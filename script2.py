@@ -672,4 +672,3 @@ else:
     new_tab(file_path="note_1.txt", title="Note 1")
 
 apply_theme()
-root.mainloop()
