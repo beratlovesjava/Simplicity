@@ -1,0 +1,8 @@
+[Desktop Entry]
+Name=Simplicity
+Comment=Hafif yapiskan not defteri
+Exec=/usr/local/bin/simplicity
+Icon=simplicity
+Terminal=false
+Type=Application
+Categories=Utility;TextEditor;

@@ -1,0 +1,8 @@
+Package: simplicity-notes
+Version: 1.0.3
+Section: utils
+Priority: optional
+Architecture: all
+Depends: python3, python3-tk
+Maintainer: Simplicity
+Description: Hafif, sekmeli ve yapiskan masaustu not defteri
